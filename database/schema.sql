@@ -3,9 +3,7 @@
 -- All identifiers in English; UI text in Indonesian (in seed)
 -- ============================================================
 
-CREATE DATABASE IF NOT EXISTS ydkh CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE ydkh;
-
+-- Database & USE removed: Railway provides the database automatically via env vars
 -- ----------------------------------------------------------
 -- Foundation general profile (single row)
 -- ----------------------------------------------------------
