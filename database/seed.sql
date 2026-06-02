@@ -1,34 +1,45 @@
 -- ============================================================
--- Seed data (sample) — replace with real content before launch
--- UI text (content) is in Indonesian as per convention
+-- Seed data — Versi Umum (sample, replace before launch)
+-- UI content in Indonesian as per convention
 -- ============================================================
 
 -- Foundation profile
-INSERT INTO foundation_profile (name, tagline, description, vision, mission, email, phone, address)
+INSERT INTO foundation_profile (name, tagline, description, founding_story, vision, mission, email, phone, address)
 VALUES (
   'Yayasan Dhamar Kahuripan Haqqullah',
-  'Berkhidmat untuk umat, berlandaskan kebenaran ilahi.',
-  'Yayasan Dhamar Kahuripan Haqqullah adalah lembaga nirlaba yang berdedikasi untuk kemajuan umat melalui pendidikan, dakwah, dan pelayanan sosial yang berlandaskan nilai-nilai Islam yang lurus.',
-  'Menjadi yayasan terdepan dalam menegakkan kebenaran ilahi dan mengangkat harkat umat Islam di Indonesia.',
-  'Menyelenggarakan kegiatan pendidikan dan dakwah Islam yang berkualitas.\nMemberikan pelayanan sosial kepada masyarakat yang membutuhkan.\nMembina generasi penerus yang berakhlak mulia dan beriman kuat.\nMempererat ukhuwah islamiyah di tengah masyarakat.',
+  'Bersama membangun kehidupan yang lebih baik untuk semua.',
+  'Yayasan Dhamar Kahuripan Haqqullah adalah lembaga nirlaba yang berdedikasi untuk kemajuan masyarakat melalui pendidikan, pemberdayaan, dan pelayanan sosial yang inklusif dan berkelanjutan.',
+  'Yayasan Dhamar Kahuripan Haqqullah lahir dari keprihatinan mendalam terhadap kondisi sosial masyarakat yang memerlukan perhatian dan dukungan. Didirikan oleh sekelompok individu yang berdedikasi, yayasan ini bertekad untuk hadir sebagai mitra nyata dalam perjalanan masyarakat menuju kehidupan yang lebih baik, bermartabat, dan sejahtera.',
+  'Menjadi yayasan terdepan dalam mewujudkan kehidupan masyarakat yang berdaya, sejahtera, dan bermartabat.',
+  'Menyelenggarakan program pendidikan dan pemberdayaan masyarakat yang berkualitas.\nMemberikan pelayanan sosial kepada masyarakat yang membutuhkan.\nMembina generasi penerus yang berkarakter, kreatif, dan berdaya saing.\nMembangun kemitraan strategis untuk menciptakan dampak yang lebih luas.',
   'info@ydkh.or.id',
   '+62 800 0000 0000',
   'Jl. Contoh No. 1, Kota, Provinsi, Indonesia'
 );
 
--- History entries (timeline)
-INSERT INTO history (year, title, description) VALUES
-(2010, 'Gagasan Awal', 'Lahirnya gagasan pendirian yayasan oleh sekelompok tokoh masyarakat dan ulama yang bersatu tekad untuk mendirikan lembaga dakwah yang berlandaskan kebenaran ilahi.'),
-(2012, 'Pendirian Yayasan', 'Yayasan Dhamar Kahuripan Haqqullah resmi berdiri dan mendapat pengesahan hukum. Susunan pengurus pertama dikukuhkan dalam sebuah majelis yang dihadiri para tokoh agama dan masyarakat.'),
-(2015, 'Pengembangan Program', 'Yayasan mulai mengembangkan program-program unggulan di bidang pendidikan, dakwah, dan sosial kemasyarakatan yang menjangkau lapisan masyarakat yang lebih luas.'),
-(2020, 'Dekade Pertama', 'Memasuki satu dekade keberadaannya, yayasan telah melayani ribuan warga dan memperkuat fondasi kelembagaan menuju visi jangka panjang.'),
-(2024, 'Transformasi Digital', 'Yayasan melakukan transformasi digital dengan kehadiran website resmi ini sebagai wujud keterbukaan informasi dan pelayanan yang lebih baik kepada masyarakat.');
+-- Milestones
+INSERT INTO milestones (year, title, description) VALUES
+(2010, 'Gagasan Awal', 'Sekelompok tokoh masyarakat bersepakat untuk mendirikan lembaga sosial yang dapat memberikan dampak nyata bagi kehidupan masyarakat sekitar.'),
+(2012, 'Pendirian Yayasan', 'Yayasan Dhamar Kahuripan Haqqullah resmi berdiri secara hukum. Susunan pengurus pertama ditetapkan dan program awal mulai dirancang.'),
+(2015, 'Pengembangan Program', 'Yayasan memperluas jangkauan program di bidang pendidikan, kesehatan, dan pemberdayaan ekonomi masyarakat.'),
+(2018, 'Kemitraan Strategis', 'Terjalinnya berbagai kemitraan dengan organisasi lokal dan nasional untuk memperkuat kapasitas dan dampak program yayasan.'),
+(2022, 'Penguatan Kelembagaan', 'Yayasan melakukan pembenahan internal dan penguatan tata kelola untuk memastikan keberlanjutan program jangka panjang.'),
+(2024, 'Transformasi Digital', 'Peluncuran website resmi sebagai wujud keterbukaan informasi dan komitmen yayasan terhadap pelayanan publik yang lebih baik.');
 
--- Board members (sample — replace with real data)
-INSERT INTO board_members (name, position, photo_url, bio, display_order) VALUES
-('H. Ahmad Fauzi', 'Ketua Umum', NULL, 'Memimpin yayasan dengan penuh amanah dan dedikasi sejak periode pertama kepengurusan.', 1),
-('Hj. Siti Rahmawati', 'Wakil Ketua', NULL, 'Bertanggung jawab atas koordinasi program dan pengembangan sumber daya manusia yayasan.', 2),
-('Ustadz Muhammad Ridwan', 'Sekretaris Umum', NULL, 'Mengelola administrasi dan kesekretariatan yayasan dengan tertib dan profesional.', 3),
+-- Board members
+INSERT INTO board_members (full_name, position, photo_url, bio, order_index) VALUES
+('Ahmad Fauzi, S.H.', 'Ketua Umum', NULL, 'Memimpin yayasan dengan penuh amanah dan dedikasi untuk kemajuan masyarakat.', 1),
+('Siti Rahmawati, M.M.', 'Wakil Ketua', NULL, 'Bertanggung jawab atas koordinasi program dan pengembangan sumber daya yayasan.', 2),
+('Muhammad Ridwan', 'Sekretaris Umum', NULL, 'Mengelola administrasi dan kesekretariatan yayasan secara tertib dan profesional.', 3),
 ('Ahmad Yusuf, S.E.', 'Bendahara Umum', NULL, 'Mengelola keuangan yayasan secara transparan dan akuntabel.', 4),
-('Ustadz Hasan Basri', 'Ketua Bidang Dakwah', NULL, 'Memimpin kegiatan dakwah dan pengajian di bawah naungan yayasan.', 5),
-('Dr. Nurhayati, M.Pd.', 'Ketua Bidang Pendidikan', NULL, 'Mengembangkan program pendidikan Islam yang berkualitas dan inklusif.', 6);
+('Hasan Basri, S.Pd.', 'Ketua Bidang Pendidikan', NULL, 'Memimpin program pendidikan dan pemberdayaan generasi muda.', 5),
+('Dr. Nurhayati, M.Pd.', 'Ketua Bidang Sosial', NULL, 'Mengembangkan program sosial kemasyarakatan yang inklusif dan berkelanjutan.', 6);
+
+-- Programs
+INSERT INTO programs (title, description, image_url) VALUES
+('Beasiswa Pendidikan', 'Program beasiswa untuk siswa dan mahasiswa berprestasi dari keluarga kurang mampu, agar mereka dapat terus mengakses pendidikan berkualitas tanpa hambatan finansial.', NULL),
+('Pemberdayaan UMKM', 'Pendampingan dan pelatihan bagi pelaku usaha mikro, kecil, dan menengah agar mampu mengembangkan usaha secara mandiri dan berkelanjutan.', NULL),
+('Kesehatan Masyarakat', 'Layanan kesehatan gratis dan penyuluhan hidup sehat untuk masyarakat di daerah yang memiliki keterbatasan akses terhadap fasilitas kesehatan.', NULL),
+('Rumah Belajar', 'Pusat kegiatan belajar dan pengembangan keterampilan bagi anak-anak dan remaja di lingkungan sekitar yayasan.', NULL),
+('Bantuan Sosial Darurat', 'Respon cepat berupa bantuan pangan, sandang, dan kebutuhan dasar bagi masyarakat yang terdampak bencana atau kondisi darurat.', NULL),
+('Lingkungan Hidup', 'Program pelestarian lingkungan melalui penghijauan, pengelolaan sampah, dan edukasi lingkungan kepada masyarakat.', NULL);

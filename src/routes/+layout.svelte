@@ -4,8 +4,10 @@
 
   const navLinks = [
     { href: '/', label: 'Beranda' },
-    { href: '/history', label: 'Sejarah' },
-    { href: '/management', label: 'Pengurus' },
+    { href: '/about', label: 'Tentang Kami' },
+    { href: '/board', label: 'Pengurus' },
+    { href: '/programs', label: 'Program' },
+    { href: '/gallery', label: 'Galeri' },
     { href: '/contact', label: 'Kontak' }
   ];
 
@@ -88,7 +90,7 @@
         <img src="/logo.png" alt="Logo YDKH" class="h-15 w-15 object-contain" />
       </div>
       <p class="font-bold text-accent">Yayasan Dhamar Kahuripan Haqqullah</p>
-      <p class="text-sm text-gray-300">Berkhidmat untuk umat, berlandaskan kebenaran ilahi.</p>
+      <p class="text-sm text-gray-300">Bersama membangun kehidupan yang lebih baik untuk semua.</p>
     </div>
 
     <!-- Quick links -->
