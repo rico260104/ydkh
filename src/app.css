@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3, h4 {
+    @apply font-bold text-primary-dark;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-dark transition-colors duration-200;
+  }
+  .btn-accent {
+    @apply bg-accent text-primary-dark px-6 py-3 rounded-lg font-semibold hover:bg-accent-dark transition-colors duration-200;
+  }
+  .section-title {
+    @apply text-3xl font-bold text-primary-dark mb-2;
+  }
+  .section-subtitle {
+    @apply text-accent-dark font-semibold uppercase tracking-widest text-sm mb-4;
+  }
+  .card {
+    @apply bg-white rounded-xl shadow-md overflow-hidden border border-gray-100;
+  }
+}
