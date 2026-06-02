@@ -35,7 +35,6 @@
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
               />
             {:else}
-              <!-- Fallback avatar -->
               <div class="w-24 h-24 rounded-full bg-white flex items-center justify-center text-primary text-4xl font-bold">
                 {member.name.charAt(0).toUpperCase()}
               </div>

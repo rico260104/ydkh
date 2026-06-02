@@ -1,10 +1,10 @@
 -- ============================================================
--- Database Schema for Yayasan Dhamar Kahuripan Haqqullah
--- All identifiers in English; UI text in Indonesian (in seed)
+-- Database Schema — Yayasan Dhamar Kahuripan Haqqullah
+-- All identifiers in English; UI text (seed) in Indonesian
 -- ============================================================
 
-CREATE DATABASE IF NOT EXISTS ydkh CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE ydkh;
+CREATE DATABASE IF NOT EXISTS ydkh_umum CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE ydkh_umum;
 
 -- ----------------------------------------------------------
 -- Foundation general profile (single row)

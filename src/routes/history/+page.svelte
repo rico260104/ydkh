@@ -29,7 +29,7 @@
 
       {#each entries as entry, i}
         <div class="relative flex flex-col md:flex-row {i % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'} items-start md:items-center gap-4 mb-12">
-          <!-- Year badge (center dot) -->
+          <!-- Year dot -->
           <div class="absolute left-6 md:left-1/2 -translate-x-1/2 w-12 h-12 rounded-full bg-primary border-4 border-accent flex items-center justify-center z-10 flex-shrink-0">
             <span class="text-white text-xs font-bold leading-none text-center">{entry.year}</span>
           </div>

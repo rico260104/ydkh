@@ -31,19 +31,19 @@ npm run dev
 ```
 src/
   routes/
-    +layout.svelte          # Navbar & Footer global
-    +page.svelte            # Beranda
-    history/+page.svelte    # Sejarah Pendirian
-    management/+page.svelte # Susunan Pengurus
-    contact/+page.svelte    # Kontak
+    +layout.svelte            # Navbar & Footer global
+    +page.svelte              # Beranda
+    history/+page.svelte      # Sejarah Pendirian
+    management/+page.svelte   # Susunan Pengurus
+    contact/+page.svelte      # Kontak
   lib/
-    db.js                   # Koneksi MySQL (pool)
+    db.js                     # Koneksi MySQL (pool)
 database/
-  schema.sql                # DDL tabel
-  seed.sql                  # Data contoh
-  seed.js                   # Runner seed Node.js
+  schema.sql                  # DDL tabel
+  seed.sql                    # Data contoh
+  seed.js                     # Runner seed Node.js
 static/
-  logo.png                  # Logo yayasan (letakkan manual)
+  logo.png                    # Logo yayasan (letakkan manual)
 ```
 
 ## Konvensi Kode
