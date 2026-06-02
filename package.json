@@ -6,6 +6,8 @@
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",
+    "start": "node database/migrate.js && node build",
+    "db:migrate": "node database/migrate.js",
     "db:seed": "node database/seed.js"
   },
   "devDependencies": {

@@ -13,11 +13,14 @@ import 'dotenv/config';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 async function run() {
+  // Support both Railway (MYSQL*) and local (.env DB_*) variables
   const connection = await createConnection({
-    host: process.env.DB_HOST || 'localhost',
-    port: Number(process.env.DB_PORT) || 3306,
-    user: process.env.DB_USER || 'root',
-    password: process.env.DB_PASSWORD || '',
+    host:     process.env.MYSQLHOST     || process.env.DB_HOST     || 'localhost',
+    port:     Number(process.env.MYSQLPORT || process.env.DB_PORT) || 3306,
+    user:     process.env.MYSQLUSER     || process.env.DB_USER     || 'root',
+    password: process.env.MYSQLPASSWORD || process.env.DB_PASSWORD || '',
+    database: process.env.MYSQLDATABASE || process.env.DB_NAME     || 'ydkh',
+    ssl:      process.env.MYSQL_SSL ? { rejectUnauthorized: false } : undefined,
     multipleStatements: true
   });
 

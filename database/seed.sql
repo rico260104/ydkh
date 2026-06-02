@@ -3,8 +3,6 @@
 -- UI text (content) is in Indonesian as per convention
 -- ============================================================
 
-USE ydkh;
-
 -- Foundation profile
 INSERT INTO foundation_profile (name, tagline, description, vision, mission, email, phone, address)
 VALUES (
