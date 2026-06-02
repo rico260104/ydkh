@@ -31,8 +31,24 @@
         </a>
       </div>
     </div>
-    <div class="flex-shrink-0">
-      <img src="/logo.png" alt="Logo Yayasan" class="w-48 h-48 md:w-64 md:h-64 object-contain drop-shadow-xl" />
+    <!-- Logo hero: medallion dengan border emas -->
+    <div class="flex-shrink-0 flex items-center justify-center py-4">
+      <div class="relative">
+        <!-- Halo luar: blur emas transparan -->
+        <div class="absolute -inset-5 rounded-full bg-accent opacity-15 blur-md"></div>
+        <!-- Ring emas luar -->
+        <div class="absolute -inset-3 rounded-full border-2 border-accent opacity-50"></div>
+        <!-- Ring putih tengah -->
+        <div class="absolute -inset-1 rounded-full border border-white opacity-30"></div>
+        <!-- Lingkaran utama: border emas solid + shadow -->
+        <div class="w-60 h-60 md:w-80 md:h-80 rounded-full bg-white border-4 border-accent shadow-2xl overflow-hidden flex items-center justify-center">
+          <img
+            src="/logo.png"
+            alt="Logo Yayasan Dhamar Kahuripan Haqqullah"
+            class="w-full h-full object-contain"
+          />
+        </div>
+      </div>
     </div>
   </div>
 </section>
