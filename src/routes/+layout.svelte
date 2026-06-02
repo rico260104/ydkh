@@ -18,7 +18,10 @@
   <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
     <!-- Logo & Name -->
     <a href="/" class="flex items-center gap-3">
-      <img src="/logo.png" alt="Logo YDKH" class="h-12 w-12 object-contain rounded-full bg-white p-0.5" />
+      <!-- Logo dibungkus lingkaran putih agar background PNG hitam tidak terlihat -->
+      <div class="h-11 w-11 rounded-full bg-white flex items-center justify-center shadow-md flex-shrink-0 overflow-hidden">
+        <img src="/logo.png" alt="Logo YDKH" class="h-10 w-10 object-contain" />
+      </div>
       <span class="text-white font-bold text-sm leading-tight hidden sm:block">
         Yayasan Dhamar<br />Kahuripan Haqqullah
       </span>
@@ -81,7 +84,9 @@
   <div class="max-w-6xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
     <!-- Brand -->
     <div class="flex flex-col items-start gap-3">
-      <img src="/logo.png" alt="Logo YDKH" class="h-16 w-16 object-contain rounded-full bg-white p-1" />
+      <div class="h-16 w-16 rounded-full bg-white flex items-center justify-center shadow-lg flex-shrink-0 overflow-hidden">
+        <img src="/logo.png" alt="Logo YDKH" class="h-15 w-15 object-contain" />
+      </div>
       <p class="font-bold text-accent">Yayasan Dhamar Kahuripan Haqqullah</p>
       <p class="text-sm text-gray-300">Berkhidmat untuk umat, berlandaskan kebenaran ilahi.</p>
     </div>
